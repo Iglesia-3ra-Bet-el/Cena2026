@@ -34,7 +34,7 @@ const invitados = [
   { id: 20, nombre: "Edic Ramón Cruz Roja", mesa: 1 },
   { id: 21, nombre: "Daniel Parra", mesa: 15 },
   { id: 22, nombre: "Geraldo Santos", mesa: 15 },
-  { id: 23, nombre: "Robert Junio Rodriguez", mesa: 11 },
+  { id: 23, nombre: "Robert Junior Rodriguez", mesa: 11 },
   { id: 24, nombre: "Daniel Rodriguez", mesa: 11 },
   { id: 25, nombre: "Darin Santos", mesa: 11 },
   { id: 26, nombre: "David Ullola", mesa: 9 },
