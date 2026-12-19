@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Iglesia 3ra Bet-el · Cena Navideña</title>
+  <meta name="description" content="Cena Navideña de la Iglesia 3ra Bet-el. Consulta qué mesa tienes asignada.">
+  <meta name="theme-color" content="#377334">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23377334'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23c9a45c' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23c9a45c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="pagina">
+
+    <header class="encabezado">
+      <svg class="adorno" viewBox="0 0 160 14" aria-hidden="true" focusable="false">
+        <path d="M0 7h66M94 7h66" stroke="currentColor" stroke-width="1" fill="none"/>
+        <path d="M80 1l6 6-6 6-6-6z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="68.5" cy="7" r="1.4" fill="currentColor"/>
+        <circle cx="91.5" cy="7" r="1.4" fill="currentColor"/>
+      </svg>
+      <h1 id="titulo">Iglesia 3ra Bet-el</h1>
+      <p id="detalle" class="detalle" hidden></p>
+      <p id="fecha-evento" class="fecha-evento" hidden></p>
+      <p id="mensaje" class="mensaje">Escribe tu nombre y te mostraremos dónde sentarte.</p>
+    </header>
+
+    <section id="vista-busqueda" class="busqueda" aria-label="Buscador de invitados">
+      <div class="campo">
+        <svg class="icono-lupa" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <label for="buscador" class="sr-only">Tu nombre</label>
+        <input id="buscador" type="text" role="combobox" aria-autocomplete="list"
+               aria-expanded="false" aria-controls="sugerencias"
+               autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false"
+               enterkeyhint="search" placeholder="Tu nombre">
+        <button id="btn-borrar" class="btn-icono btn-borrar" type="button" aria-label="Borrar búsqueda" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <button id="btn-voz" class="btn-icono btn-voz" type="button" aria-label="Buscar diciendo tu nombre" aria-pressed="false" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <rect x="9" y="3" width="6" height="12" rx="3" fill="currentColor"/>
+            <path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <p id="aviso" class="aviso" role="status" aria-live="polite" hidden></p>
+      <ul id="sugerencias" class="sugerencias" role="listbox" aria-label="Coincidencias" hidden></ul>
+    </section>
+
+    <section id="vista-resultado" class="resultado" hidden>
+      <article id="tarjeta" class="tarjeta">
+        <p class="encontrado">¡Te encontramos!</p>
+        <h2 id="res-nombre" class="res-nombre" tabindex="-1"></h2>
+        <p class="etiqueta-mesa">TU MESA</p>
+        <div class="mesa-aro"><span id="res-mesa" class="mesa-numero">00</span></div>
+        <p class="guia">Nuestro equipo estará encantado de acompañarte hasta tu lugar.</p>
+      </article>
+      <button id="btn-otra" class="btn-primario" type="button">Buscar otro nombre</button>
+    </section>
+
+  </main>
+
+  <script src="invitados.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
