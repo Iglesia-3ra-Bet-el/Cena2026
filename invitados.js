@@ -8,7 +8,7 @@ const evento = {
   "nombre": "Iglesia 3ra Bet-el",
   "detalle": "Cena Navideña",
   "fecha": "20 de diciembre",
-  "mensaje": "Escribe tu nombre y te mostraremos dónde sentarte."
+  "mensaje": "Escribe tu nombre."
 };
 
 const invitados = [
