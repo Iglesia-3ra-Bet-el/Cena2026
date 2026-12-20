@@ -73,50 +73,5 @@
     navigator.serviceWorker.register('./sw.js');
   }
 </script>
-  <script>
-    (function () {
-      const vistaBusqueda = document.getElementById('vista-busqueda');
-      const vistaResultado = document.getElementById('vista-resultado');
-      const btnOtra = document.getElementById('btn-otra');
-      const buscador = document.getElementById('buscador');
-
-      function mostrarBusqueda() {
-        if (vistaResultado) vistaResultado.hidden = true;
-        if (vistaBusqueda) vistaBusqueda.hidden = false;
-        window.scrollTo({ top: 0, behavior: 'instant' });
-      }
-
-      function esResultadoVisible() {
-        return vistaResultado && !vistaResultado.hidden;
-      }
-
-      if (!location.hash) {
-        history.replaceState({ vista: 'busqueda' }, '', '#busqueda');
-      }
-      history.pushState({ vista: 'busqueda' }, '', '#busqueda');
-
-      const observador = new MutationObserver(() => {
-        if (esResultadoVisible() && history.state?.vista !== 'resultado') {
-          history.pushState({ vista: 'resultado' }, '', '#resultado');
-        }
-      });
-
-      if (vistaResultado) {
-        observador.observe(vistaResultado, { attributes: true, attributeFilter: ['hidden'] });
-      }
-
-      if (btnOtra) {
-        btnOtra.addEventListener('click', () => {
-          mostrarBusqueda();
-          if (buscador) buscador.value = '';
-        });
-      }
-
-      window.addEventListener('popstate', () => {
-        mostrarBusqueda();
-        history.pushState({ vista: 'busqueda' }, '', '#busqueda');
-      });
-    })();
-  </script>
 </body>
 </html>
