@@ -26,7 +26,7 @@ const invitados = [
   { id: 12, nombre: "Ángela Valerio", mesa: 16 },
   { id: 13, nombre: "Anthony Rodriguez", mesa: 11 },
   { id: 14, nombre: "Antonia Lantigua", mesa: 6 },
-  { id: 15, nombre: "Anyely Rodriguz", mesa: 11 },
+  { id: 15, nombre: "Angely Rodriguez", mesa: 11 },
   { id: 16, nombre: "Ariana Martinez", mesa: 10 },
   { id: 17, nombre: "Berkis Silba", mesa: "LLEVAR" },
   { id: 18, nombre: "Bibian Sánchez", mesa: "NO ASISTIRA" },
